@@ -10,12 +10,12 @@
         "notification": {
           "title": "🥁 Tadban Tadban… Bhai Is Here!",
           "body": "The beat drops, Sheru Bhai arrives. Make your grand entry now!",
-          "image": "https://YOUR-CDN.example.com/push/t101_tadban_entry.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t101_tadban_entry.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t101_tadban_entry.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t101_tadban_entry.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -26,7 +26,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t101_tadban_entry.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t101_tadban_entry.jpg"
           }
         },
         "data": {
@@ -48,12 +48,12 @@
         "notification": {
           "title": "Arban Kharban, Trillion Trillion Dollar! 💰",
           "body": "Bhai's bank balance has no limit. Check your Bank App!",
-          "image": "https://YOUR-CDN.example.com/push/t102_arban_kharban.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t102_arban_kharban.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t102_arban_kharban.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t102_arban_kharban.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -64,7 +64,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t102_arban_kharban.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t102_arban_kharban.jpg"
           }
         },
         "data": {
@@ -86,12 +86,12 @@
         "notification": {
           "title": "Meri Boli… Ek Arab! 🔨",
           "body": "Nobody outbids Sheru Bhai. Go flex your billionaire life!",
-          "image": "https://YOUR-CDN.example.com/push/t103_meri_boli.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t103_meri_boli.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t103_meri_boli.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t103_meri_boli.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -102,7 +102,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t103_meri_boli.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t103_meri_boli.jpg"
           }
         },
         "data": {
@@ -124,12 +124,12 @@
         "notification": {
           "title": "Ghop Ghop Dollar 💸",
           "body": "Money too much to count? Throw it in the air, Bhai!",
-          "image": "https://YOUR-CDN.example.com/push/t104_ghop_ghop.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t104_ghop_ghop.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t104_ghop_ghop.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t104_ghop_ghop.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -140,7 +140,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t104_ghop_ghop.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t104_ghop_ghop.jpg"
           }
         },
         "data": {
@@ -162,12 +162,12 @@
         "notification": {
           "title": "Tadban Tadban… Arban Kharban 🦁",
           "body": "The viral auction king is waiting in the 3D open world!",
-          "image": "https://YOUR-CDN.example.com/push/t105_full_chant.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t105_full_chant.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t105_full_chant.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t105_full_chant.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -178,7 +178,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t105_full_chant.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t105_full_chant.jpg"
           }
         },
         "data": {
@@ -200,12 +200,12 @@
         "notification": {
           "title": "Kisi Ne Ek Arab Bola? Bhai Ne Kharab! 😎",
           "body": "Upgrade from arab to kharab – live the richest life now!",
-          "image": "https://YOUR-CDN.example.com/push/t106_outbid.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t106_outbid.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t106_outbid.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t106_outbid.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -216,7 +216,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t106_outbid.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t106_outbid.jpg"
           }
         },
         "data": {
@@ -238,12 +238,12 @@
         "notification": {
           "title": "Auction Mein Supercar Jeeti! 🏎️",
           "body": "Your new lion hypercar is in the garage. Take it out!",
-          "image": "https://YOUR-CDN.example.com/push/t107_auction_car.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t107_auction_car.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t107_auction_car.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t107_auction_car.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -254,7 +254,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t107_auction_car.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t107_auction_car.jpg"
           }
         },
         "data": {
@@ -276,12 +276,12 @@
         "notification": {
           "title": "Bid Lagi, Jet Aaya ✈️",
           "body": "Meri boli ek arab – and the private jet is yours. Fly now!",
-          "image": "https://YOUR-CDN.example.com/push/t108_auction_jet.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t108_auction_jet.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t108_auction_jet.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t108_auction_jet.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -292,7 +292,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t108_auction_jet.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t108_auction_jet.jpg"
           }
         },
         "data": {
@@ -314,12 +314,12 @@
         "notification": {
           "title": "Poora Island Hi Khareed Liya 🏝️",
           "body": "Arban kharban later – first explore your island!",
-          "image": "https://YOUR-CDN.example.com/push/t109_island.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t109_island.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t109_island.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t109_island.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -330,7 +330,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t109_island.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t109_island.jpg"
           }
         },
         "data": {
@@ -352,12 +352,12 @@
         "notification": {
           "title": "Aaj Ka Episode: Bhai Ki Zindagi 🎬",
           "body": "Like the AI serial, but YOU control the story. Play now!",
-          "image": "https://YOUR-CDN.example.com/push/t110_episode.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t110_episode.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t110_episode.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t110_episode.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -368,7 +368,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t110_episode.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t110_episode.jpg"
           }
         },
         "data": {
@@ -390,12 +390,12 @@
         "notification": {
           "title": "Chota Sheru Bhi Bolta Hai: Tadban! 🐾",
           "body": "Even the cub knows the chant. Do you? Play now!",
-          "image": "https://YOUR-CDN.example.com/push/t111_chota_tadban.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t111_chota_tadban.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t111_chota_tadban.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t111_chota_tadban.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -406,7 +406,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t111_chota_tadban.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t111_chota_tadban.jpg"
           }
         },
         "data": {
@@ -429,12 +429,12 @@
         "notification": {
           "title": "Tadban Tadban… Subah Ho Gayi! ☀️",
           "body": "Rise and shine, Bhai. Your royal day starts with a drumroll!",
-          "image": "https://YOUR-CDN.example.com/push/t_n01_tadban_morning.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n01_tadban_morning.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n01_tadban_morning.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n01_tadban_morning.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -445,7 +445,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n01_tadban_morning.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n01_tadban_morning.jpg"
           }
         },
         "data": {
@@ -468,12 +468,12 @@
         "notification": {
           "title": "Weekend Aaya, Tadban Tadban! 🎉",
           "body": "Mansion party, supercars and jets – full weekend swag!",
-          "image": "https://YOUR-CDN.example.com/push/t_n02_tadban_weekend.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n02_tadban_weekend.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n02_tadban_weekend.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n02_tadban_weekend.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -484,7 +484,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n02_tadban_weekend.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n02_tadban_weekend.jpg"
           }
         },
         "data": {
@@ -506,12 +506,12 @@
         "notification": {
           "title": "Hypercar Ki Boli? Ek Arab! 🏎️",
           "body": "The lion hypercar is yours. Go take it for a spin!",
-          "image": "https://YOUR-CDN.example.com/push/t_n03_boli_hypercar.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n03_boli_hypercar.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n03_boli_hypercar.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n03_boli_hypercar.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -522,7 +522,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n03_boli_hypercar.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n03_boli_hypercar.jpg"
           }
         },
         "data": {
@@ -544,12 +544,12 @@
         "notification": {
           "title": "Diamond Crown? Meri Boli Ek Arab! 💎",
           "body": "Win the auction, wear the crown. Open your wardrobe now!",
-          "image": "https://YOUR-CDN.example.com/push/t_n04_boli_crown.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n04_boli_crown.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n04_boli_crown.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n04_boli_crown.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -560,7 +560,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n04_boli_crown.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n04_boli_crown.jpg"
           }
         },
         "data": {
@@ -582,12 +582,12 @@
         "notification": {
           "title": "Garage Mein Gaadiyan: Arban Kharban 🚗",
           "body": "Okay, 15 – but every one is a beast. Which one today?",
-          "image": "https://YOUR-CDN.example.com/push/t_n05_garage.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n05_garage.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n05_garage.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n05_garage.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -598,7 +598,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n05_garage.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n05_garage.jpg"
           }
         },
         "data": {
@@ -620,12 +620,12 @@
         "notification": {
           "title": "Treasure Room Update: Arban Kharban 🪙",
           "body": "Gold count just went off the charts. Go see it!",
-          "image": "https://YOUR-CDN.example.com/push/t_n06_treasure.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n06_treasure.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n06_treasure.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n06_treasure.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -636,7 +636,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n06_treasure.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n06_treasure.jpg"
           }
         },
         "data": {
@@ -658,12 +658,12 @@
         "notification": {
           "title": "Trillion Trillion Dollar Ka Sher 🦁",
           "body": "Richest lion on the island. Live like him today!",
-          "image": "https://YOUR-CDN.example.com/push/t_n07_trillion.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n07_trillion.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n07_trillion.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n07_trillion.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -674,7 +674,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n07_trillion.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n07_trillion.jpg"
           }
         },
         "data": {
@@ -696,12 +696,12 @@
         "notification": {
           "title": "Ghop Ghop Dollar, Ghop Ghop Swag 💸",
           "body": "Throw banknotes in the air from your mansion balcony!",
-          "image": "https://YOUR-CDN.example.com/push/t_n08_ghop_swag.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n08_ghop_swag.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n08_ghop_swag.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n08_ghop_swag.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -712,7 +712,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n08_ghop_swag.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n08_ghop_swag.jpg"
           }
         },
         "data": {
@@ -734,12 +734,12 @@
         "notification": {
           "title": "Bank App Bol Raha: Ghop Ghop! 📱",
           "body": "Your balance is too big to count. Check it now!",
-          "image": "https://YOUR-CDN.example.com/push/t_n09_ghop_bank.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n09_ghop_bank.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n09_ghop_bank.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n09_ghop_bank.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -750,7 +750,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n09_ghop_bank.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n09_ghop_bank.jpg"
           }
         },
         "data": {
@@ -772,12 +772,12 @@
         "notification": {
           "title": "Tadban Tadban… Chopper Aa Gaya 🚁",
           "body": "Your helicopter just landed at Royal Hill. Fly now!",
-          "image": "https://YOUR-CDN.example.com/push/t_n10_tadban_heli.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n10_tadban_heli.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n10_tadban_heli.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n10_tadban_heli.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -788,7 +788,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n10_tadban_heli.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n10_tadban_heli.jpg"
           }
         },
         "data": {
@@ -810,12 +810,12 @@
         "notification": {
           "title": "Bhai Ki Boli: Wapas Aa Jao! 🔨",
           "body": "Royal Hill misses its king. One tap and you are back.",
-          "image": "https://YOUR-CDN.example.com/push/t_n11_boli_comeback.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n11_boli_comeback.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n11_boli_comeback.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n11_boli_comeback.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -826,7 +826,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n11_boli_comeback.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n11_boli_comeback.jpg"
           }
         },
         "data": {
@@ -850,12 +850,12 @@
         "notification": {
           "title": "Tadban Tadban… 2027 Aa Raha Hai! 🎆",
           "body": "Ring in the New Year with a royal mansion party!",
-          "image": "https://YOUR-CDN.example.com/push/t_n12_tadban_ny.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n12_tadban_ny.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t_n12_tadban_ny.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n12_tadban_ny.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -866,7 +866,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t_n12_tadban_ny.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n12_tadban_ny.jpg"
           }
         },
         "data": {
@@ -888,12 +888,12 @@
         "notification": {
           "title": "🚪 Gate Kholo! Sheru Bhai Ghar Aaye Hain",
           "body": "Your Royal Hill gate opens only for you. Drive in like the boss!",
-          "image": "https://YOUR-CDN.example.com/push/t001_gate_kholo.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t001_gate_kholo.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t001_gate_kholo.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t001_gate_kholo.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -904,7 +904,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t001_gate_kholo.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t001_gate_kholo.jpg"
           }
         },
         "data": {
@@ -926,12 +926,12 @@
         "notification": {
           "title": "Raasta Chhodo… Bhai Ki Entry Hai 🦁",
           "body": "The whole island is waiting for your grand entry. Tap to arrive!",
-          "image": "https://YOUR-CDN.example.com/push/t002_entry.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t002_entry.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t002_entry.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t002_entry.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -942,7 +942,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t002_entry.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t002_entry.jpg"
           }
         },
         "data": {
@@ -964,12 +964,12 @@
         "notification": {
           "title": "Shor Kyun Band Ho Gaya? 🤫",
           "body": "Because Sheru Bhai just logged in. Show them who's back!",
-          "image": "https://YOUR-CDN.example.com/push/t003_silence.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t003_silence.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t003_silence.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t003_silence.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -980,7 +980,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t003_silence.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t003_silence.jpg"
           }
         },
         "data": {
@@ -1002,12 +1002,12 @@
         "notification": {
           "title": "Jungle Ho Ya Sheher… Raja Ek Hi 👑",
           "body": "The city needs its king. Come rule your island today!",
-          "image": "https://YOUR-CDN.example.com/push/t004_one_king.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t004_one_king.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t004_one_king.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t004_one_king.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1018,7 +1018,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t004_one_king.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t004_one_king.jpg"
           }
         },
         "data": {
@@ -1040,12 +1040,12 @@
         "notification": {
           "title": "Kursi Khali Karo, Asli Boss Aa Gaya 💼",
           "body": "Your office chair is waiting at Royal Hill. Take your seat!",
-          "image": "https://YOUR-CDN.example.com/push/t005_kursi.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t005_kursi.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t005_kursi.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t005_kursi.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1056,7 +1056,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t005_kursi.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t005_kursi.jpg"
           }
         },
         "data": {
@@ -1078,12 +1078,12 @@
         "notification": {
           "title": "Apna Time Hum Khud Laate Hain ⏰",
           "body": "Don't wait for your time – open Sheru Bhai and make it!",
-          "image": "https://YOUR-CDN.example.com/push/t006_apna_time.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t006_apna_time.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t006_apna_time.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t006_apna_time.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1094,7 +1094,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t006_apna_time.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t006_apna_time.jpg"
           }
         },
         "data": {
@@ -1116,12 +1116,12 @@
         "notification": {
           "title": "Hum Bolte Kam, Market Zyada Hilti Hai 📈",
           "body": "Check your Bank App – Bhai's wealth just went up!",
-          "image": "https://YOUR-CDN.example.com/push/t007_market.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t007_market.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t007_market.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t007_market.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1132,7 +1132,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t007_market.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t007_market.jpg"
           }
         },
         "data": {
@@ -1154,12 +1154,12 @@
         "notification": {
           "title": "Pehle Gaadi Dekho, Phir Baat Karo 🏎️",
           "body": "15 luxury cars in your garage. Which one will do the talking today?",
-          "image": "https://YOUR-CDN.example.com/push/t008_gaadi_dekho.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t008_gaadi_dekho.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t008_gaadi_dekho.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t008_gaadi_dekho.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1170,7 +1170,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t008_gaadi_dekho.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t008_gaadi_dekho.jpg"
           }
         },
         "data": {
@@ -1192,12 +1192,12 @@
         "notification": {
           "title": "Sheru Bhai Is Back! 🔥",
           "body": "The island has been too quiet without you. Make some noise!",
-          "image": "https://YOUR-CDN.example.com/push/t009_back.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t009_back.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t009_back.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t009_back.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1208,7 +1208,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t009_back.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t009_back.jpg"
           }
         },
         "data": {
@@ -1230,12 +1230,12 @@
         "notification": {
           "title": "Shaadi Kisi Ki Bhi, Entry Bhai Ki 💍",
           "body": "Arrive at the party in a gold helicopter. Nobody beats that entry!",
-          "image": "https://YOUR-CDN.example.com/push/t010_wedding_entry.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t010_wedding_entry.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t010_wedding_entry.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t010_wedding_entry.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1246,7 +1246,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t010_wedding_entry.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t010_wedding_entry.jpg"
           }
         },
         "data": {
@@ -1268,12 +1268,12 @@
         "notification": {
           "title": "Ek Arab? Theek Hai… Do Arab! 💰",
           "body": "Bhai never loses a bid. Spend big in your billionaire life!",
-          "image": "https://YOUR-CDN.example.com/push/t011_ek_arab.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t011_ek_arab.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t011_ek_arab.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t011_ek_arab.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1284,7 +1284,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t011_ek_arab.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t011_ek_arab.jpg"
           }
         },
         "data": {
@@ -1306,12 +1306,12 @@
         "notification": {
           "title": "🔨 Auction Mein Bhai Ka Raaj",
           "body": "Everyone's bidding, but only one lion wins. Play the boss life!",
-          "image": "https://YOUR-CDN.example.com/push/t012_auction.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t012_auction.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t012_auction.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t012_auction.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1322,7 +1322,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t012_auction.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t012_auction.jpg"
           }
         },
         "data": {
@@ -1344,12 +1344,12 @@
         "notification": {
           "title": "Das Hazaar Crore? Double Likho ✍️",
           "body": "Your treasure room is overflowing. Go count your gold!",
-          "image": "https://YOUR-CDN.example.com/push/t013_double.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t013_double.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t013_double.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t013_double.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1360,7 +1360,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t013_double.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t013_double.jpg"
           }
         },
         "data": {
@@ -1382,12 +1382,12 @@
         "notification": {
           "title": "Cheque Mat Maango, Bank Khareed Lo 🏦",
           "body": "Open your Bank App and flex that unlimited balance!",
-          "image": "https://YOUR-CDN.example.com/push/t014_bank.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t014_bank.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t014_bank.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t014_bank.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1398,7 +1398,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t014_bank.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t014_bank.jpg"
           }
         },
         "data": {
@@ -1420,12 +1420,12 @@
         "notification": {
           "title": "💸 Paisa Hi Paisa!",
           "body": "Throw banknotes in the air and show your desi swag!",
-          "image": "https://YOUR-CDN.example.com/push/t015_money_rain.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t015_money_rain.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t015_money_rain.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t015_money_rain.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1436,7 +1436,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t015_money_rain.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t015_money_rain.jpg"
           }
         },
         "data": {
@@ -1458,12 +1458,12 @@
         "notification": {
           "title": "Duniya Ka Sabse Ameer Sher 🦁",
           "body": "Mansion, jets and 15 supercars. Live the richest lion life!",
-          "image": "https://YOUR-CDN.example.com/push/t016_richest.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t016_richest.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t016_richest.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t016_richest.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1474,7 +1474,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t016_richest.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t016_richest.jpg"
           }
         },
         "data": {
@@ -1496,12 +1496,12 @@
         "notification": {
           "title": "Sheru Bhai Ki Net Worth Kitni? 🤑",
           "body": "Find out in your Bank App. Spoiler: it's a LOT.",
-          "image": "https://YOUR-CDN.example.com/push/t017_net_worth.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t017_net_worth.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t017_net_worth.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t017_net_worth.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1512,7 +1512,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t017_net_worth.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t017_net_worth.jpg"
           }
         },
         "data": {
@@ -1534,12 +1534,12 @@
         "notification": {
           "title": "Crown Bhi Diamond Ka 💎",
           "body": "Swap your gold crown for diamonds – kings upgrade daily!",
-          "image": "https://YOUR-CDN.example.com/push/t018_diamond_crown.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t018_diamond_crown.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t018_diamond_crown.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t018_diamond_crown.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1550,7 +1550,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t018_diamond_crown.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t018_diamond_crown.jpg"
           }
         },
         "data": {
@@ -1572,12 +1572,12 @@
         "notification": {
           "title": "Khazana Khul Gaya! 🪙",
           "body": "Your secret treasure room has new gold waiting. Go see!",
-          "image": "https://YOUR-CDN.example.com/push/t019_khazana.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t019_khazana.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t019_khazana.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t019_khazana.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1588,7 +1588,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t019_khazana.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t019_khazana.jpg"
           }
         },
         "data": {
@@ -1610,12 +1610,12 @@
         "notification": {
           "title": "Supercar 40 Crore Ki 🏎️",
           "body": "And Bhai still drives it like it's nothing. Take it out now!",
-          "image": "https://YOUR-CDN.example.com/push/t020_40crore.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t020_40crore.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t020_40crore.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t020_40crore.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1626,7 +1626,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t020_40crore.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t020_40crore.jpg"
           }
         },
         "data": {
@@ -1648,12 +1648,12 @@
         "notification": {
           "title": "Meeting 5 Min Ki, Chopper Chalu Rakho 🚁",
           "body": "Your helicopter is on the helipad, rotors spinning. Fly now!",
-          "image": "https://YOUR-CDN.example.com/push/t021_chopper.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t021_chopper.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t021_chopper.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t021_chopper.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1664,7 +1664,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t021_chopper.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t021_chopper.jpg"
           }
         },
         "data": {
@@ -1686,12 +1686,12 @@
         "notification": {
           "title": "Log Line Mein, Hum Badalon Ke Upar ☁️",
           "body": "Skip the traffic. Take your jet above the island clouds!",
-          "image": "https://YOUR-CDN.example.com/push/t022_clouds.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t022_clouds.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t022_clouds.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t022_clouds.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1702,7 +1702,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t022_clouds.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t022_clouds.jpg"
           }
         },
         "data": {
@@ -1724,12 +1724,12 @@
         "notification": {
           "title": "Upar Baadal, Haath Mein Chai ☕",
           "body": "Best chai is the one sipped from a helicopter. Fly today!",
-          "image": "https://YOUR-CDN.example.com/push/t023_chai_sky.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t023_chai_sky.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t023_chai_sky.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t023_chai_sky.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1740,7 +1740,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t023_chai_sky.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t023_chai_sky.jpg"
           }
         },
         "data": {
@@ -1762,12 +1762,12 @@
         "notification": {
           "title": "Traffic Jam Neeche Chhod Aaye 🛫",
           "body": "Why drive when you can fly? Your fighter jet is ready.",
-          "image": "https://YOUR-CDN.example.com/push/t024_traffic.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t024_traffic.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t024_traffic.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t024_traffic.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1778,7 +1778,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t024_traffic.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t024_traffic.jpg"
           }
         },
         "data": {
@@ -1800,12 +1800,12 @@
         "notification": {
           "title": "Upar Se Sab Chhota Dikhta Hai 👀",
           "body": "Even your enemies. Take the jet up and see for yourself!",
-          "image": "https://YOUR-CDN.example.com/push/t025_upar_se.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t025_upar_se.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t025_upar_se.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t025_upar_se.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1816,7 +1816,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t025_upar_se.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t025_upar_se.jpg"
           }
         },
         "data": {
@@ -1838,12 +1838,12 @@
         "notification": {
           "title": "Bhai Ka Private Jet Ready ✈️",
           "body": "Take off from the island airport in royal style!",
-          "image": "https://YOUR-CDN.example.com/push/t026_private_jet.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t026_private_jet.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t026_private_jet.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t026_private_jet.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1854,7 +1854,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t026_private_jet.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t026_private_jet.jpg"
           }
         },
         "data": {
@@ -1876,12 +1876,12 @@
         "notification": {
           "title": "Rooftop Landing Challenge 🚁",
           "body": "Can you land perfectly at Royal Hill? Only real Bhais can!",
-          "image": "https://YOUR-CDN.example.com/push/t027_landing.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t027_landing.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t027_landing.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t027_landing.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1892,7 +1892,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t027_landing.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t027_landing.jpg"
           }
         },
         "data": {
@@ -1914,12 +1914,12 @@
         "notification": {
           "title": "Kitna Bhi Ameer Ho Jao… Tapri Chai ☕",
           "body": "Even kings love cutting chai. Drive to the village for a break!",
-          "image": "https://YOUR-CDN.example.com/push/t028_tapri.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t028_tapri.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t028_tapri.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t028_tapri.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1930,7 +1930,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t028_tapri.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t028_tapri.jpg"
           }
         },
         "data": {
@@ -1952,12 +1952,12 @@
         "notification": {
           "title": "40 Crore Ki Gaadi, 10 Rs Ki Chai 😄",
           "body": "That's true desi swag. Live it now!",
-          "image": "https://YOUR-CDN.example.com/push/t029_cutting_chai.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t029_cutting_chai.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t029_cutting_chai.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t029_cutting_chai.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -1968,7 +1968,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t029_cutting_chai.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t029_cutting_chai.jpg"
           }
         },
         "data": {
@@ -1990,12 +1990,12 @@
         "notification": {
           "title": "Baarish Ruk Jaayegi. Sheru Bhai Nahi ☔",
           "body": "It's raining on the island – perfect weather for a wild drive!",
-          "image": "https://YOUR-CDN.example.com/push/t030_baarish.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t030_baarish.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t030_baarish.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t030_baarish.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2006,7 +2006,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t030_baarish.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t030_baarish.jpg"
           }
         },
         "data": {
@@ -2028,12 +2028,12 @@
         "notification": {
           "title": "Toofan Se Mat Darao… Hum Khud Toofan 🌪️",
           "body": "Switch on storm weather and rule the roads!",
-          "image": "https://YOUR-CDN.example.com/push/t031_toofan.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t031_toofan.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t031_toofan.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t031_toofan.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2044,7 +2044,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t031_toofan.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t031_toofan.jpg"
           }
         },
         "data": {
@@ -2067,12 +2067,12 @@
         "notification": {
           "title": "Duniya So Rahi Hai… Hum Aage Hain 🌙",
           "body": "Night drive time! Empty roads, top speed.",
-          "image": "https://YOUR-CDN.example.com/push/t032_night.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t032_night.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t032_night.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t032_night.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2083,7 +2083,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t032_night.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t032_night.jpg"
           }
         },
         "data": {
@@ -2105,12 +2105,12 @@
         "notification": {
           "title": "DJ Wale, Bass Double Kar De! 🎶",
           "body": "Pool party at Royal Hill tonight. Join the fun!",
-          "image": "https://YOUR-CDN.example.com/push/t033_dj.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t033_dj.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t033_dj.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t033_dj.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2121,7 +2121,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t033_dj.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t033_dj.jpg"
           }
         },
         "data": {
@@ -2143,12 +2143,12 @@
         "notification": {
           "title": "Chintu, Camera Seedha Pakad! 📸",
           "body": "Aaj Bhai ka vlog hai. Open the Camera App and shoot!",
-          "image": "https://YOUR-CDN.example.com/push/t034_vlog.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t034_vlog.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t034_vlog.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t034_vlog.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2159,7 +2159,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t034_vlog.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t034_vlog.jpg"
           }
         },
         "data": {
@@ -2181,12 +2181,12 @@
         "notification": {
           "title": "Duniya Idhar, Sheru Bhai Udhar 🔥",
           "body": "Be different. Be the boss. Play now!",
-          "image": "https://YOUR-CDN.example.com/push/t035_duniya_idhar.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t035_duniya_idhar.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t035_duniya_idhar.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t035_duniya_idhar.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2197,7 +2197,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t035_duniya_idhar.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t035_duniya_idhar.jpg"
           }
         },
         "data": {
@@ -2219,12 +2219,12 @@
         "notification": {
           "title": "Bhai, Tension Mat Le 😎",
           "body": "Take a royal break – your mansion and supercars are waiting.",
-          "image": "https://YOUR-CDN.example.com/push/t036_tension.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t036_tension.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t036_tension.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t036_tension.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2235,7 +2235,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t036_tension.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t036_tension.jpg"
           }
         },
         "data": {
@@ -2257,12 +2257,12 @@
         "notification": {
           "title": "Desi Swag, Royal Andaaz 👑",
           "body": "Live like a king, drive like a boss, show your swag!",
-          "image": "https://YOUR-CDN.example.com/push/t037_swag.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t037_swag.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t037_swag.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t037_swag.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2273,7 +2273,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t037_swag.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t037_swag.jpg"
           }
         },
         "data": {
@@ -2295,12 +2295,12 @@
         "notification": {
           "title": "Chacha Ko Bolo, Gaon Ki Dawat Hai 🍛",
           "body": "Drive to the countryside village – Bhai is visiting home!",
-          "image": "https://YOUR-CDN.example.com/push/t038_dawat.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t038_dawat.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t038_dawat.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t038_dawat.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2311,7 +2311,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t038_dawat.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t038_dawat.jpg"
           }
         },
         "data": {
@@ -2333,12 +2333,12 @@
         "notification": {
           "title": "Wahi Laut Aaye… Bas Gaadi Badal Gayi 🚗",
           "body": "Return to the village in your lion hypercar. Big flex!",
-          "image": "https://YOUR-CDN.example.com/push/t039_laut_aaye.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t039_laut_aaye.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t039_laut_aaye.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t039_laut_aaye.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2349,7 +2349,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t039_laut_aaye.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t039_laut_aaye.jpg"
           }
         },
         "data": {
@@ -2371,12 +2371,12 @@
         "notification": {
           "title": "Gaadiyan Paanch, Sher Ek 🦁",
           "body": "Lead your supercar convoy across the island highway!",
-          "image": "https://YOUR-CDN.example.com/push/t040_convoy.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t040_convoy.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t040_convoy.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t040_convoy.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2387,7 +2387,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t040_convoy.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t040_convoy.jpg"
           }
         },
         "data": {
@@ -2409,12 +2409,12 @@
         "notification": {
           "title": "Admission Nahi, Poora School Le Liya 🏫",
           "body": "That's Bhai-level money. Check your Bank App now!",
-          "image": "https://YOUR-CDN.example.com/push/t041_school.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t041_school.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t041_school.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t041_school.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2425,7 +2425,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t041_school.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t041_school.jpg"
           }
         },
         "data": {
@@ -2447,12 +2447,12 @@
         "notification": {
           "title": "Cake Baad Mein, Pehle Chaabi Pakdo 🔑",
           "body": "A new ride is waiting in your garage. Grab the keys!",
-          "image": "https://YOUR-CDN.example.com/push/t042_chaabi.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t042_chaabi.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t042_chaabi.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t042_chaabi.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2463,7 +2463,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t042_chaabi.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t042_chaabi.jpg"
           }
         },
         "data": {
@@ -2485,12 +2485,12 @@
         "notification": {
           "title": "Chota Sheru Bhi Fan Hai! 🦁",
           "body": "Even the little one wants to be like Bhai. Show him how!",
-          "image": "https://YOUR-CDN.example.com/push/t043_chota.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t043_chota.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t043_chota.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t043_chota.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2501,7 +2501,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t043_chota.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t043_chota.jpg"
           }
         },
         "data": {
@@ -2523,12 +2523,12 @@
         "notification": {
           "title": "Chota Sheru Asking: Aaj Kahan? 🐾",
           "body": "Beach, village or stadium? Plan today's royal outing!",
-          "image": "https://YOUR-CDN.example.com/push/t044_chota_trip.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t044_chota_trip.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t044_chota_trip.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t044_chota_trip.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2539,7 +2539,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t044_chota_trip.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t044_chota_trip.jpg"
           }
         },
         "data": {
@@ -2561,12 +2561,12 @@
         "notification": {
           "title": "Sheru Bhai Trend Ab Game Mein! 📱",
           "body": "Stop watching reels – BE Sheru Bhai in the 3D open world!",
-          "image": "https://YOUR-CDN.example.com/push/t045_trend.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t045_trend.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t045_trend.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t045_trend.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2577,7 +2577,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t045_trend.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t045_trend.jpg"
           }
         },
         "data": {
@@ -2599,12 +2599,12 @@
         "notification": {
           "title": "Sheru Bhai Kaun Hai? 🤔",
           "body": "Play and find out what it means to be the island's king!",
-          "image": "https://YOUR-CDN.example.com/push/t046_kaun_hai.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t046_kaun_hai.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t046_kaun_hai.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t046_kaun_hai.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2615,7 +2615,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t046_kaun_hai.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t046_kaun_hai.jpg"
           }
         },
         "data": {
@@ -2637,12 +2637,12 @@
         "notification": {
           "title": "Reels Mein Dekha, Ab Khud Khelo 🎮",
           "body": "Drive his cars, fly his jets, wear his crown. Play now!",
-          "image": "https://YOUR-CDN.example.com/push/t047_reels.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t047_reels.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t047_reels.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t047_reels.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2653,7 +2653,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t047_reels.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t047_reels.jpg"
           }
         },
         "data": {
@@ -2675,12 +2675,12 @@
         "notification": {
           "title": "Asli Sheru Bhai Game Yahi Hai 🦁",
           "body": "3D open world, 15 cars, jets and offline play. Jump in!",
-          "image": "https://YOUR-CDN.example.com/push/t049_real_game.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t049_real_game.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t049_real_game.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t049_real_game.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2691,7 +2691,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t049_real_game.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t049_real_game.jpg"
           }
         },
         "data": {
@@ -2713,12 +2713,12 @@
         "notification": {
           "title": "Apna Sheru Bhai Video Banao 🎥",
           "body": "Use the Camera App, capture epic moments, gain fame!",
-          "image": "https://YOUR-CDN.example.com/push/t050_video.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t050_video.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t050_video.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t050_video.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2729,7 +2729,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t050_video.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t050_video.jpg"
           }
         },
         "data": {
@@ -2751,12 +2751,12 @@
         "notification": {
           "title": "Sheru Bhai Ki Photo Chahiye? 📸",
           "body": "Take royal selfies at Royal Hill and the beach!",
-          "image": "https://YOUR-CDN.example.com/push/t051_photo.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t051_photo.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t051_photo.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t051_photo.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2767,7 +2767,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t051_photo.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t051_photo.jpg"
           }
         },
         "data": {
@@ -2789,12 +2789,12 @@
         "notification": {
           "title": "4K Wallpaper Moment 🖼️",
           "body": "Capture a stunning sunset shot with your Camera App!",
-          "image": "https://YOUR-CDN.example.com/push/t052_wallpaper.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t052_wallpaper.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t052_wallpaper.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t052_wallpaper.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2805,7 +2805,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t052_wallpaper.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t052_wallpaper.jpg"
           }
         },
         "data": {
@@ -2827,12 +2827,12 @@
         "notification": {
           "title": "Viral Lion, Now Playable 🦁",
           "body": "The internet's favourite lion boss is waiting for you!",
-          "image": "https://YOUR-CDN.example.com/push/t054_viral_lion.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t054_viral_lion.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t054_viral_lion.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t054_viral_lion.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2843,7 +2843,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t054_viral_lion.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t054_viral_lion.jpg"
           }
         },
         "data": {
@@ -2865,12 +2865,12 @@
         "notification": {
           "title": "Sher Akela Hi Kaafi Hai 🦁",
           "body": "No squad needed. Rule the island solo – fully offline!",
-          "image": "https://YOUR-CDN.example.com/push/t057_akela.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t057_akela.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t057_akela.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t057_akela.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2881,7 +2881,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t057_akela.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t057_akela.jpg"
           }
         },
         "data": {
@@ -2903,12 +2903,12 @@
         "notification": {
           "title": "Attitude Level: Sheru Bhai 😤",
           "body": "Show the island your royal attitude today!",
-          "image": "https://YOUR-CDN.example.com/push/t058_attitude.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t058_attitude.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t058_attitude.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t058_attitude.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2919,7 +2919,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t058_attitude.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t058_attitude.jpg"
           }
         },
         "data": {
@@ -2941,12 +2941,12 @@
         "notification": {
           "title": "Boss Vibes Only 💼",
           "body": "Black Premium suit + golden aviators = unstoppable.",
-          "image": "https://YOUR-CDN.example.com/push/t059_boss.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t059_boss.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t059_boss.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t059_boss.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2957,7 +2957,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t059_boss.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t059_boss.jpg"
           }
         },
         "data": {
@@ -2979,12 +2979,12 @@
         "notification": {
           "title": "Island Ka Raja Kaun? Tum! 👑",
           "body": "Claim your throne at Royal Hill now.",
-          "image": "https://YOUR-CDN.example.com/push/t060_raja.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t060_raja.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t060_raja.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t060_raja.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -2995,7 +2995,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t060_raja.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t060_raja.jpg"
           }
         },
         "data": {
@@ -3017,12 +3017,12 @@
         "notification": {
           "title": "Darr? Woh Kya Hota Hai? 🦁",
           "body": "Escape the cops in a high-speed chase. Fearless Bhai only!",
-          "image": "https://YOUR-CDN.example.com/push/t061_fearless.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t061_fearless.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t061_fearless.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t061_fearless.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3033,7 +3033,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t061_fearless.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t061_fearless.jpg"
           }
         },
         "data": {
@@ -3055,12 +3055,12 @@
         "notification": {
           "title": "Police Bhi Chup Ho Gayi 🚓",
           "body": "Visit police HQ… if you've got the guts, Bhai!",
-          "image": "https://YOUR-CDN.example.com/push/t062_police.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t062_police.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t062_police.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t062_police.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3071,7 +3071,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t062_police.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t062_police.jpg"
           }
         },
         "data": {
@@ -3093,12 +3093,12 @@
         "notification": {
           "title": "Royal Swag Activated ✨",
           "body": "New day, new look. Open your wardrobe!",
-          "image": "https://YOUR-CDN.example.com/push/t063_royal.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t063_royal.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t063_royal.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t063_royal.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3109,7 +3109,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t063_royal.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t063_royal.jpg"
           }
         },
         "data": {
@@ -3131,12 +3131,12 @@
         "notification": {
           "title": "Sher Ki Sawari: Lion Hypercar 🏁",
           "body": "White, black and gold – drive the most iconic ride!",
-          "image": "https://YOUR-CDN.example.com/push/t065_hypercar.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t065_hypercar.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t065_hypercar.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t065_hypercar.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3147,7 +3147,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t065_hypercar.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t065_hypercar.jpg"
           }
         },
         "data": {
@@ -3169,12 +3169,12 @@
         "notification": {
           "title": "Petrol Mehenga? Bhai Ko Kya! ⛽",
           "body": "Fill up all 15 cars and hit the highway!",
-          "image": "https://YOUR-CDN.example.com/push/t066_petrol.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t066_petrol.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t066_petrol.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t066_petrol.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3185,7 +3185,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t066_petrol.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t066_petrol.jpg"
           }
         },
         "data": {
@@ -3207,12 +3207,12 @@
         "notification": {
           "title": "Formula Car Pe Bhai 🏎️",
           "body": "Feel F1 speed on the island highway!",
-          "image": "https://YOUR-CDN.example.com/push/t067_formula.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t067_formula.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t067_formula.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t067_formula.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3223,7 +3223,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t067_formula.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t067_formula.jpg"
           }
         },
         "data": {
@@ -3245,12 +3245,12 @@
         "notification": {
           "title": "Superbike Pe Sheru 🏍️",
           "body": "Beach roads + superbike = perfect evening ride.",
-          "image": "https://YOUR-CDN.example.com/push/t068_superbike.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t068_superbike.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t068_superbike.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t068_superbike.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3261,7 +3261,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t068_superbike.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t068_superbike.jpg"
           }
         },
         "data": {
@@ -3283,12 +3283,12 @@
         "notification": {
           "title": "Showroom Mein Golden Car Ghoom Rahi 🏆",
           "body": "Visit the premium showroom – the rotating gold racer awaits!",
-          "image": "https://YOUR-CDN.example.com/push/t069_showroom.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t069_showroom.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t069_showroom.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t069_showroom.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3299,7 +3299,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t069_showroom.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t069_showroom.jpg"
           }
         },
         "data": {
@@ -3321,12 +3321,12 @@
         "notification": {
           "title": "Ek Tap, Gaadi Haazir 📱",
           "body": "Summon any ride instantly from your Vehicle App!",
-          "image": "https://YOUR-CDN.example.com/push/t070_order.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t070_order.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t070_order.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t070_order.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3337,7 +3337,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t070_order.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t070_order.jpg"
           }
         },
         "data": {
@@ -3359,12 +3359,12 @@
         "notification": {
           "title": "White Gold Suit = Trending Look ✨",
           "body": "Wear the iconic viral outfit in-game now!",
-          "image": "https://YOUR-CDN.example.com/push/t071_suit.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t071_suit.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t071_suit.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t071_suit.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3375,7 +3375,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t071_suit.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t071_suit.jpg"
           }
         },
         "data": {
@@ -3397,12 +3397,12 @@
         "notification": {
           "title": "Gold Aviators Pehno, Swag Dikhao 🕶️",
           "body": "The viral look is one tap away in your wardrobe.",
-          "image": "https://YOUR-CDN.example.com/push/t072_aviators.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t072_aviators.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t072_aviators.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t072_aviators.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3413,7 +3413,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t072_aviators.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t072_aviators.jpg"
           }
         },
         "data": {
@@ -3435,12 +3435,12 @@
         "notification": {
           "title": "Kaunsa Look Aaj? 🤔",
           "body": "White Gold, Classic or Black Premium – you decide!",
-          "image": "https://YOUR-CDN.example.com/push/t074_combo.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t074_combo.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t074_combo.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t074_combo.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3451,7 +3451,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t074_combo.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t074_combo.jpg"
           }
         },
         "data": {
@@ -3473,12 +3473,12 @@
         "notification": {
           "title": "Bhai Hai Mera ❤️",
           "body": "Real bhai never leaves you alone. Neither does Sheru. Play!",
-          "image": "https://YOUR-CDN.example.com/push/t075_bhai_hai.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t075_bhai_hai.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t075_bhai_hai.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t075_bhai_hai.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3489,7 +3489,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t075_bhai_hai.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t075_bhai_hai.jpg"
           }
         },
         "data": {
@@ -3511,12 +3511,12 @@
         "notification": {
           "title": "Dost Ko Bhi Sheru Bana Do 🤝",
           "body": "Share the game with your friends and flex together!",
-          "image": "https://YOUR-CDN.example.com/push/t076_share.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t076_share.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t076_share.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t076_share.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3527,7 +3527,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t076_share.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t076_share.jpg"
           }
         },
         "data": {
@@ -3549,12 +3549,12 @@
         "notification": {
           "title": "Duniya Saath Chhode, Sheru Saath Rahe 🦁",
           "body": "Your royal life is always here – even offline.",
-          "image": "https://YOUR-CDN.example.com/push/t077_saath.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t077_saath.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t077_saath.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t077_saath.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3565,7 +3565,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t077_saath.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t077_saath.jpg"
           }
         },
         "data": {
@@ -3587,12 +3587,12 @@
         "notification": {
           "title": "Bhai, Kahan Ho? 📞",
           "body": "Royal Hill is asking for you. Come back home!",
-          "image": "https://YOUR-CDN.example.com/push/t078_kahan.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t078_kahan.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t078_kahan.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t078_kahan.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3603,7 +3603,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t078_kahan.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t078_kahan.jpg"
           }
         },
         "data": {
@@ -3625,12 +3625,12 @@
         "notification": {
           "title": "Gaadiyan Dhool Kha Rahi Hain 🚗",
           "body": "3 days without a drive? Your supercars miss you!",
-          "image": "https://YOUR-CDN.example.com/push/t079_dhool.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t079_dhool.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t079_dhool.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t079_dhool.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3641,7 +3641,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t079_dhool.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t079_dhool.jpg"
           }
         },
         "data": {
@@ -3663,12 +3663,12 @@
         "notification": {
           "title": "Island Bina Raja Ke 👑",
           "body": "A week without the king! Return and rule again.",
-          "image": "https://YOUR-CDN.example.com/push/t080_bina_raja.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t080_bina_raja.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t080_bina_raja.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t080_bina_raja.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3679,7 +3679,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t080_bina_raja.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t080_bina_raja.jpg"
           }
         },
         "data": {
@@ -3702,12 +3702,12 @@
         "notification": {
           "title": "Good Morning, Sheru Bhai ☀️",
           "body": "Chai, sunrise and a supercar. Start the royal day!",
-          "image": "https://YOUR-CDN.example.com/push/t081_morning.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t081_morning.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t081_morning.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t081_morning.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3718,7 +3718,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t081_morning.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t081_morning.jpg"
           }
         },
         "data": {
@@ -3741,12 +3741,12 @@
         "notification": {
           "title": "Shaam Ki Sawari? 🌆",
           "body": "Sunset drive along the coast is waiting for you.",
-          "image": "https://YOUR-CDN.example.com/push/t082_evening.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t082_evening.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t082_evening.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t082_evening.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3757,7 +3757,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t082_evening.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t082_evening.jpg"
           }
         },
         "data": {
@@ -3780,12 +3780,12 @@
         "notification": {
           "title": "Raat Ke Raja 🌙",
           "body": "Night-time island, empty roads. Perfect for Bhai!",
-          "image": "https://YOUR-CDN.example.com/push/t083_night.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t083_night.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t083_night.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t083_night.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3796,7 +3796,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t083_night.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t083_night.jpg"
           }
         },
         "data": {
@@ -3818,12 +3818,12 @@
         "notification": {
           "title": "Net Nahi? Bhai Phir Bhi Chalega 📴",
           "body": "Sheru Bhai plays fully offline. Anytime, anywhere!",
-          "image": "https://YOUR-CDN.example.com/push/t084_offline.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t084_offline.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t084_offline.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t084_offline.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3834,7 +3834,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t084_offline.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t084_offline.jpg"
           }
         },
         "data": {
@@ -3856,12 +3856,12 @@
         "notification": {
           "title": "🆕 Naya Update, Naya Swag",
           "body": "Fresh improvements just landed. Update and play!",
-          "image": "https://YOUR-CDN.example.com/push/t086_update.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t086_update.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t086_update.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t086_update.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3872,7 +3872,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t086_update.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t086_update.jpg"
           }
         },
         "data": {
@@ -3894,12 +3894,12 @@
         "notification": {
           "title": "Bhai Ko 5 Star Do ⭐⭐⭐⭐⭐",
           "body": "Loving the royal life? Rate us and support the game!",
-          "image": "https://YOUR-CDN.example.com/push/t087_rate.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t087_rate.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t087_rate.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t087_rate.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3910,7 +3910,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t087_rate.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t087_rate.jpg"
           }
         },
         "data": {
@@ -3932,12 +3932,12 @@
         "notification": {
           "title": "Aaj Ka Challenge: Drive + Fly + Selfie 🏆",
           "body": "Do all three today and feel like a true boss!",
-          "image": "https://YOUR-CDN.example.com/push/t088_challenge.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t088_challenge.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t088_challenge.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t088_challenge.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3948,7 +3948,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t088_challenge.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t088_challenge.jpg"
           }
         },
         "data": {
@@ -3972,12 +3972,12 @@
         "notification": {
           "title": "🎄 Merry Christmas, Sheru Bhai!",
           "body": "Royal Hill is lit up for Christmas. Come celebrate!",
-          "image": "https://YOUR-CDN.example.com/push/t089_christmas.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t089_christmas.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t089_christmas.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t089_christmas.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -3988,7 +3988,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t089_christmas.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t089_christmas.jpg"
           }
         },
         "data": {
@@ -4012,12 +4012,12 @@
         "notification": {
           "title": "🎆 2027 Mein Bhai Ka Raaj",
           "body": "Ring in the New Year with a royal mansion party!",
-          "image": "https://YOUR-CDN.example.com/push/t090_newyear.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t090_newyear.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t090_newyear.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t090_newyear.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -4028,7 +4028,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t090_newyear.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t090_newyear.jpg"
           }
         },
         "data": {
@@ -4055,12 +4055,12 @@
         "notification": {
           "title": "❄️ Thand Mein Bhi Garmi Bhai Ki",
           "body": "Cold outside, hot supercars inside. Take a winter drive!",
-          "image": "https://YOUR-CDN.example.com/push/t092_winter.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t092_winter.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t092_winter.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t092_winter.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -4071,7 +4071,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t092_winter.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t092_winter.jpg"
           }
         },
         "data": {
@@ -4094,12 +4094,12 @@
         "notification": {
           "title": "Weekend = Bhai Time 🎉",
           "body": "Mansion, cars, jets – make this weekend royal!",
-          "image": "https://YOUR-CDN.example.com/push/t093_weekend.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t093_weekend.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t093_weekend.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t093_weekend.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -4110,7 +4110,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t093_weekend.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t093_weekend.jpg"
           }
         },
         "data": {
@@ -4134,12 +4134,12 @@
         "notification": {
           "title": "🪁 Patang Udao, Jet Udao!",
           "body": "Celebrate the festive season – fly high over the island!",
-          "image": "https://YOUR-CDN.example.com/push/t094_kite.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t094_kite.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t094_kite.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t094_kite.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -4150,7 +4150,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t094_kite.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t094_kite.jpg"
           }
         },
         "data": {
@@ -4174,12 +4174,12 @@
         "notification": {
           "title": "🇮🇳 Republic Day Flyover",
           "body": "Fly your fighter jet with pride over the island!",
-          "image": "https://YOUR-CDN.example.com/push/t095_republic.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t095_republic.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t095_republic.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t095_republic.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -4190,7 +4190,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t095_republic.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t095_republic.jpg"
           }
         },
         "data": {
@@ -4212,12 +4212,12 @@
         "notification": {
           "title": "Live Like a King. Drive Like a Boss. 👑",
           "body": "Show your desi swag in the 3D open world!",
-          "image": "https://YOUR-CDN.example.com/push/t100_tagline.jpg"
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t100_tagline.jpg"
         },
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://YOUR-CDN.example.com/push/t100_tagline.jpg",
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t100_tagline.jpg",
             "click_action": "OPEN_GAME"
           }
         },
@@ -4228,7 +4228,7 @@
             }
           },
           "fcm_options": {
-            "image": "https://YOUR-CDN.example.com/push/t100_tagline.jpg"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t100_tagline.jpg"
           }
         },
         "data": {
