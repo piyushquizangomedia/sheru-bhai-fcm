@@ -15,8 +15,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t101_tadban_entry.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t101_tadban_entry.jpg"
           }
         },
         "apns": {
@@ -53,8 +52,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t102_arban_kharban.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t102_arban_kharban.jpg"
           }
         },
         "apns": {
@@ -91,8 +89,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t103_meri_boli.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t103_meri_boli.jpg"
           }
         },
         "apns": {
@@ -129,8 +126,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t104_ghop_ghop.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t104_ghop_ghop.jpg"
           }
         },
         "apns": {
@@ -167,8 +163,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t105_full_chant.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t105_full_chant.jpg"
           }
         },
         "apns": {
@@ -205,8 +200,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t106_outbid.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t106_outbid.jpg"
           }
         },
         "apns": {
@@ -243,8 +237,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t107_auction_car.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t107_auction_car.jpg"
           }
         },
         "apns": {
@@ -281,8 +274,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t108_auction_jet.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t108_auction_jet.jpg"
           }
         },
         "apns": {
@@ -319,8 +311,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t109_island.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t109_island.jpg"
           }
         },
         "apns": {
@@ -357,8 +348,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t110_episode.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t110_episode.jpg"
           }
         },
         "apns": {
@@ -395,8 +385,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t111_chota_tadban.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t111_chota_tadban.jpg"
           }
         },
         "apns": {
@@ -434,8 +423,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n01_tadban_morning.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n01_tadban_morning.jpg"
           }
         },
         "apns": {
@@ -473,8 +461,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n02_tadban_weekend.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n02_tadban_weekend.jpg"
           }
         },
         "apns": {
@@ -511,8 +498,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n03_boli_hypercar.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n03_boli_hypercar.jpg"
           }
         },
         "apns": {
@@ -549,8 +535,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n04_boli_crown.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n04_boli_crown.jpg"
           }
         },
         "apns": {
@@ -587,8 +572,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n05_garage.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n05_garage.jpg"
           }
         },
         "apns": {
@@ -625,8 +609,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n06_treasure.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n06_treasure.jpg"
           }
         },
         "apns": {
@@ -663,8 +646,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n07_trillion.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n07_trillion.jpg"
           }
         },
         "apns": {
@@ -701,8 +683,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n08_ghop_swag.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n08_ghop_swag.jpg"
           }
         },
         "apns": {
@@ -739,8 +720,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n09_ghop_bank.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n09_ghop_bank.jpg"
           }
         },
         "apns": {
@@ -777,8 +757,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n10_tadban_heli.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n10_tadban_heli.jpg"
           }
         },
         "apns": {
@@ -815,8 +794,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n11_boli_comeback.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n11_boli_comeback.jpg"
           }
         },
         "apns": {
@@ -855,8 +833,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n12_tadban_ny.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t_n12_tadban_ny.jpg"
           }
         },
         "apns": {
@@ -893,8 +870,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t001_gate_kholo.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t001_gate_kholo.jpg"
           }
         },
         "apns": {
@@ -931,8 +907,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t002_entry.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t002_entry.jpg"
           }
         },
         "apns": {
@@ -969,8 +944,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t003_silence.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t003_silence.jpg"
           }
         },
         "apns": {
@@ -1007,8 +981,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t004_one_king.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t004_one_king.jpg"
           }
         },
         "apns": {
@@ -1045,8 +1018,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t005_kursi.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t005_kursi.jpg"
           }
         },
         "apns": {
@@ -1083,8 +1055,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t006_apna_time.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t006_apna_time.jpg"
           }
         },
         "apns": {
@@ -1121,8 +1092,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t007_market.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t007_market.jpg"
           }
         },
         "apns": {
@@ -1159,8 +1129,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t008_gaadi_dekho.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t008_gaadi_dekho.jpg"
           }
         },
         "apns": {
@@ -1197,8 +1166,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t009_back.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t009_back.jpg"
           }
         },
         "apns": {
@@ -1235,8 +1203,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t010_wedding_entry.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t010_wedding_entry.jpg"
           }
         },
         "apns": {
@@ -1273,8 +1240,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t011_ek_arab.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t011_ek_arab.jpg"
           }
         },
         "apns": {
@@ -1311,8 +1277,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t012_auction.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t012_auction.jpg"
           }
         },
         "apns": {
@@ -1349,8 +1314,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t013_double.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t013_double.jpg"
           }
         },
         "apns": {
@@ -1387,8 +1351,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t014_bank.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t014_bank.jpg"
           }
         },
         "apns": {
@@ -1425,8 +1388,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t015_money_rain.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t015_money_rain.jpg"
           }
         },
         "apns": {
@@ -1463,8 +1425,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t016_richest.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t016_richest.jpg"
           }
         },
         "apns": {
@@ -1501,8 +1462,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t017_net_worth.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t017_net_worth.jpg"
           }
         },
         "apns": {
@@ -1539,8 +1499,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t018_diamond_crown.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t018_diamond_crown.jpg"
           }
         },
         "apns": {
@@ -1577,8 +1536,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t019_khazana.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t019_khazana.jpg"
           }
         },
         "apns": {
@@ -1615,8 +1573,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t020_40crore.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t020_40crore.jpg"
           }
         },
         "apns": {
@@ -1653,8 +1610,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t021_chopper.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t021_chopper.jpg"
           }
         },
         "apns": {
@@ -1691,8 +1647,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t022_clouds.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t022_clouds.jpg"
           }
         },
         "apns": {
@@ -1729,8 +1684,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t023_chai_sky.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t023_chai_sky.jpg"
           }
         },
         "apns": {
@@ -1767,8 +1721,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t024_traffic.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t024_traffic.jpg"
           }
         },
         "apns": {
@@ -1805,8 +1758,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t025_upar_se.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t025_upar_se.jpg"
           }
         },
         "apns": {
@@ -1843,8 +1795,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t026_private_jet.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t026_private_jet.jpg"
           }
         },
         "apns": {
@@ -1881,8 +1832,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t027_landing.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t027_landing.jpg"
           }
         },
         "apns": {
@@ -1919,8 +1869,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t028_tapri.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t028_tapri.jpg"
           }
         },
         "apns": {
@@ -1957,8 +1906,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t029_cutting_chai.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t029_cutting_chai.jpg"
           }
         },
         "apns": {
@@ -1995,8 +1943,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t030_baarish.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t030_baarish.jpg"
           }
         },
         "apns": {
@@ -2033,8 +1980,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t031_toofan.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t031_toofan.jpg"
           }
         },
         "apns": {
@@ -2072,8 +2018,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t032_night.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t032_night.jpg"
           }
         },
         "apns": {
@@ -2110,8 +2055,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t033_dj.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t033_dj.jpg"
           }
         },
         "apns": {
@@ -2148,8 +2092,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t034_vlog.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t034_vlog.jpg"
           }
         },
         "apns": {
@@ -2186,8 +2129,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t035_duniya_idhar.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t035_duniya_idhar.jpg"
           }
         },
         "apns": {
@@ -2224,8 +2166,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t036_tension.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t036_tension.jpg"
           }
         },
         "apns": {
@@ -2262,8 +2203,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t037_swag.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t037_swag.jpg"
           }
         },
         "apns": {
@@ -2300,8 +2240,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t038_dawat.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t038_dawat.jpg"
           }
         },
         "apns": {
@@ -2338,8 +2277,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t039_laut_aaye.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t039_laut_aaye.jpg"
           }
         },
         "apns": {
@@ -2376,8 +2314,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t040_convoy.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t040_convoy.jpg"
           }
         },
         "apns": {
@@ -2414,8 +2351,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t041_school.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t041_school.jpg"
           }
         },
         "apns": {
@@ -2452,8 +2388,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t042_chaabi.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t042_chaabi.jpg"
           }
         },
         "apns": {
@@ -2490,8 +2425,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t043_chota.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t043_chota.jpg"
           }
         },
         "apns": {
@@ -2528,8 +2462,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t044_chota_trip.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t044_chota_trip.jpg"
           }
         },
         "apns": {
@@ -2566,8 +2499,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t045_trend.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t045_trend.jpg"
           }
         },
         "apns": {
@@ -2604,8 +2536,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t046_kaun_hai.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t046_kaun_hai.jpg"
           }
         },
         "apns": {
@@ -2642,8 +2573,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t047_reels.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t047_reels.jpg"
           }
         },
         "apns": {
@@ -2680,8 +2610,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t049_real_game.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t049_real_game.jpg"
           }
         },
         "apns": {
@@ -2718,8 +2647,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t050_video.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t050_video.jpg"
           }
         },
         "apns": {
@@ -2756,8 +2684,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t051_photo.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t051_photo.jpg"
           }
         },
         "apns": {
@@ -2794,8 +2721,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t052_wallpaper.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t052_wallpaper.jpg"
           }
         },
         "apns": {
@@ -2832,8 +2758,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t054_viral_lion.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t054_viral_lion.jpg"
           }
         },
         "apns": {
@@ -2870,8 +2795,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t057_akela.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t057_akela.jpg"
           }
         },
         "apns": {
@@ -2908,8 +2832,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t058_attitude.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t058_attitude.jpg"
           }
         },
         "apns": {
@@ -2946,8 +2869,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t059_boss.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t059_boss.jpg"
           }
         },
         "apns": {
@@ -2984,8 +2906,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t060_raja.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t060_raja.jpg"
           }
         },
         "apns": {
@@ -3022,8 +2943,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t061_fearless.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t061_fearless.jpg"
           }
         },
         "apns": {
@@ -3060,8 +2980,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t062_police.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t062_police.jpg"
           }
         },
         "apns": {
@@ -3098,8 +3017,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t063_royal.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t063_royal.jpg"
           }
         },
         "apns": {
@@ -3136,8 +3054,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t065_hypercar.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t065_hypercar.jpg"
           }
         },
         "apns": {
@@ -3174,8 +3091,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t066_petrol.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t066_petrol.jpg"
           }
         },
         "apns": {
@@ -3212,8 +3128,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t067_formula.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t067_formula.jpg"
           }
         },
         "apns": {
@@ -3250,8 +3165,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t068_superbike.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t068_superbike.jpg"
           }
         },
         "apns": {
@@ -3288,8 +3202,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t069_showroom.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t069_showroom.jpg"
           }
         },
         "apns": {
@@ -3326,8 +3239,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t070_order.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t070_order.jpg"
           }
         },
         "apns": {
@@ -3364,8 +3276,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t071_suit.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t071_suit.jpg"
           }
         },
         "apns": {
@@ -3402,8 +3313,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t072_aviators.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t072_aviators.jpg"
           }
         },
         "apns": {
@@ -3440,8 +3350,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t074_combo.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t074_combo.jpg"
           }
         },
         "apns": {
@@ -3478,8 +3387,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t075_bhai_hai.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t075_bhai_hai.jpg"
           }
         },
         "apns": {
@@ -3516,8 +3424,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t076_share.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t076_share.jpg"
           }
         },
         "apns": {
@@ -3554,8 +3461,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t077_saath.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t077_saath.jpg"
           }
         },
         "apns": {
@@ -3592,8 +3498,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t078_kahan.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t078_kahan.jpg"
           }
         },
         "apns": {
@@ -3630,8 +3535,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t079_dhool.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t079_dhool.jpg"
           }
         },
         "apns": {
@@ -3668,8 +3572,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t080_bina_raja.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t080_bina_raja.jpg"
           }
         },
         "apns": {
@@ -3707,8 +3610,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t081_morning.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t081_morning.jpg"
           }
         },
         "apns": {
@@ -3746,8 +3648,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t082_evening.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t082_evening.jpg"
           }
         },
         "apns": {
@@ -3785,8 +3686,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t083_night.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t083_night.jpg"
           }
         },
         "apns": {
@@ -3823,8 +3723,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t084_offline.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t084_offline.jpg"
           }
         },
         "apns": {
@@ -3861,8 +3760,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t086_update.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t086_update.jpg"
           }
         },
         "apns": {
@@ -3899,8 +3797,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t087_rate.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t087_rate.jpg"
           }
         },
         "apns": {
@@ -3937,8 +3834,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t088_challenge.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t088_challenge.jpg"
           }
         },
         "apns": {
@@ -3977,8 +3873,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t089_christmas.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t089_christmas.jpg"
           }
         },
         "apns": {
@@ -4017,8 +3912,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t090_newyear.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t090_newyear.jpg"
           }
         },
         "apns": {
@@ -4060,8 +3954,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t092_winter.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t092_winter.jpg"
           }
         },
         "apns": {
@@ -4099,8 +3992,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t093_weekend.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t093_weekend.jpg"
           }
         },
         "apns": {
@@ -4139,8 +4031,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t094_kite.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t094_kite.jpg"
           }
         },
         "apns": {
@@ -4179,8 +4070,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t095_republic.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t095_republic.jpg"
           }
         },
         "apns": {
@@ -4217,8 +4107,7 @@
         "android": {
           "priority": "high",
           "notification": {
-            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t100_tagline.jpg",
-            "click_action": "OPEN_GAME"
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-fcm/main/fcm/images_jpg/t100_tagline.jpg"
           }
         },
         "apns": {

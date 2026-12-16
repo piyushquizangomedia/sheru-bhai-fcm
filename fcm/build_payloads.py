@@ -57,10 +57,8 @@ def build(image_base_url: str, topic: str, lapsed_topic: str):
                 },
                 "android": {
                     "priority": "high",
-                    "notification": {
-                        "image": image_url,
-                        "click_action": "OPEN_GAME",
-                    },
+                    # No click_action: a tap then opens the game's launcher activity.
+                    "notification": {"image": image_url},
                 },
                 "apns": {
                     "payload": {"aps": {"mutable-content": 1}},

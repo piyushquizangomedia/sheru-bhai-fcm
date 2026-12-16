@@ -4,10 +4,10 @@ on:
   schedule:
     # GitHub cron is UTC (IST = UTC+5:30). Fired 5 min early because
     # scheduled runs often start late. The step below maps each line to a slot.
-    - cron: '25 3 * * *'   # 09:30 IST
-    - cron: '25 7 * * *'   # 13:30 IST
-    - cron: '25 13 * * *'  # 19:30 IST
-    - cron: '25 15 * * *'  # 21:30 IST
+    - cron: '55 3 * * *'   # 09:30 IST
+    - cron: '55 7 * * *'   # 13:30 IST
+    - cron: '55 13 * * *'  # 19:30 IST
+    - cron: '55 15 * * *'  # 21:30 IST
   workflow_dispatch:
     inputs:
       slot:
@@ -73,10 +73,10 @@ jobs:
           fi
           if [ "$EVENT" = "schedule" ]; then
             case "$SCHEDULE" in
-              '25 3 * * *')  SLOT=09:30 ;;
-              '25 7 * * *')  SLOT=13:30 ;;
-              '25 13 * * *') SLOT=19:30 ;;
-              '25 15 * * *') SLOT=21:30 ;;
+              '55 3 * * *')  SLOT=09:30 ;;
+              '55 7 * * *')  SLOT=13:30 ;;
+              '55 13 * * *') SLOT=19:30 ;;
+              '55 15 * * *') SLOT=21:30 ;;
               *) echo "Unknown schedule '$SCHEDULE'"; exit 1 ;;
             esac
           else
