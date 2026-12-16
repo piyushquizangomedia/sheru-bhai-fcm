@@ -4,3 +4,4 @@ key.json
 *service-account*.json
 *firebase-adminsdk*.json
 __pycache__/
+gha-creds-*.json

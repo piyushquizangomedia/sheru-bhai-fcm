@@ -26,6 +26,7 @@ on:
 
 permissions:
   contents: write   # to commit send_state.json back
+  id-token: write   # keyless login to Google (Workload Identity Federation)
 
 concurrency:
   group: fcm-send
@@ -48,12 +49,13 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Write service-account key
-        env:
-          FIREBASE_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
-        run: |
-          if [ -z "$FIREBASE_SA" ]; then echo "Secret FIREBASE_SERVICE_ACCOUNT is not set"; exit 1; fi
-          printf '%s' "$FIREBASE_SA" > "$RUNNER_TEMP/sa.json"
+      # No key file: the org blocks service-account keys. GitHub's OIDC token is
+      # exchanged for short-lived credentials of the Firebase service account.
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: firebase-adminsdk-fbsvc@sheru-bhai-bubble.iam.gserviceaccount.com
+          project_id: sheru-bhai-bubble
 
       - name: Send
         env:
@@ -66,7 +68,7 @@ jobs:
           DRY=""
           [ "$IN_DRY" = "true" ] && DRY="--dry-run"
           if [ -n "$IN_LAPSED" ]; then
-            python send_notifications.py --send-lapsed "$IN_LAPSED" --credentials "$RUNNER_TEMP/sa.json" $DRY
+            python send_notifications.py --send-lapsed "$IN_LAPSED" --credentials "" $DRY
             exit 0
           fi
           if [ "$EVENT" = "schedule" ]; then
@@ -80,7 +82,7 @@ jobs:
           else
             SLOT="$IN_SLOT"
           fi
-          python send_notifications.py --slot "$SLOT" --credentials "$RUNNER_TEMP/sa.json" $DRY
+          python send_notifications.py --slot "$SLOT" --credentials "" $DRY
 
       - name: Commit send state
         run: |
@@ -91,7 +93,3 @@ jobs:
           git commit -m "FCM: update send state [skip ci]"
           git pull --rebase
           git push
-
-      - name: Remove key
-        if: always()
-        run: rm -f "$RUNNER_TEMP/sa.json"
