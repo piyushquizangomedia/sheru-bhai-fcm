@@ -122,10 +122,13 @@ def send(item, args):
     n = item["fcm"]["message"]["notification"]
     target = args.test_token[:12] + "…" if args.test_token else item["fcm"]["message"]["topic"]
     print(f"[{datetime.now(TZ):%Y-%m-%d %H:%M}] #{item['id']} -> {target}: {n['title']}")
-    if args.dry_run:
+    if args.dry_run and not args.fcm_dry_run:
         return "dry-run"
     from firebase_admin import messaging
-    msg_id = messaging.send(to_message(item["fcm"], args.test_token))
+    msg_id = messaging.send(to_message(item["fcm"], args.test_token), dry_run=args.fcm_dry_run)
+    if args.fcm_dry_run:
+        print("FCM accepted the message (validated only, not delivered):", msg_id)
+        return msg_id
     with LOG.open("a", encoding="utf-8") as f:
         f.write(json.dumps({"time": datetime.now(TZ).isoformat(), "id": item["id"],
                             "target": target, "fcm_id": msg_id}, ensure_ascii=False) + "\n")
@@ -177,14 +180,18 @@ def main():
     ap.add_argument("--daemon", action="store_true")
     ap.add_argument("--slot", help="09:30 | 13:30 | 19:30 | 21:30 | auto")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--fcm-dry-run", action="store_true",
+                    help="like --dry-run, but FCM validates the message (needs credentials; delivers nothing)")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--credentials", default=os.environ.get("GOOGLE_APPLICATION_CREDENTIALS"))
     ap.add_argument("--test-token")
     ap.add_argument("--send-lapsed", type=int)
     args = ap.parse_args()
+    if args.fcm_dry_run:
+        args.dry_run = True
 
     items = json.loads(PAYLOADS.read_text(encoding="utf-8"))
-    if not args.dry_run:
+    if not args.dry_run or args.fcm_dry_run:
         init_firebase(args.credentials)
 
     if args.send_lapsed:

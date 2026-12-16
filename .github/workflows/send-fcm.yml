@@ -66,7 +66,7 @@ jobs:
           IN_LAPSED: ${{ inputs.lapsed_id }}
         run: |
           DRY=""
-          [ "$IN_DRY" = "true" ] && DRY="--dry-run"
+          [ "$IN_DRY" = "true" ] && DRY="--fcm-dry-run"   # FCM validates, delivers nothing
           if [ -n "$IN_LAPSED" ]; then
             python send_notifications.py --send-lapsed "$IN_LAPSED" --credentials "" $DRY
             exit 0
