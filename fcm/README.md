@@ -66,3 +66,11 @@ schtasks /Create /TN "SheruBhaiFCM" /SC HOURLY /ST 00:05 /TR "python C:\path\fcm
 Progress is saved in `send_state.json`; each send is logged to `send_log.jsonl`. Add `--dry-run` to any command to see what would be sent without sending.
 
 To change the rules, edit the dictionaries at the top of `build_payloads.py` and rebuild.
+
+## Hourly timing on GitHub Actions
+
+GitHub's own cron runs hours late, so `.github/workflows/hourly-timer.yml` keeps time: each run waits on the `hourly-timer` environment's **wait timer (30 minutes)**, queues the next run, then starts `send-fcm.yml`. Two checks per hour, one send at most.
+
+- **Stop it:** Actions → Hourly timer → `…` → Disable workflow, then cancel the waiting run. Disable `Sheru Bhai FCM` too to stop all sends.
+- **Start it again:** enable the workflow, then Run workflow once.
+- **Don't delete the environment or its wait timer** (Settings → Environments); the timer stops itself without it.
