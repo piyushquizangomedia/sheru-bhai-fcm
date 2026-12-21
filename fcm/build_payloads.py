@@ -15,25 +15,25 @@ HERE = Path(__file__).resolve().parent
 CSV_PATH = HERE / "sheru_bhai_trending_notifications.csv"
 
 # ---- Scheduling rules (by notification id) ---------------------------------
-# slot: only send in that time slot. Slots are "09:30", "13:30", "19:30", "21:30".
+# slot: only send in that hour (IST). Slots are "07:00", "08:00" ... "23:00".
 SLOT_ONLY = {
-    12: "09:30",   # Tadban Tadban… Subah Ho Gayi
-    98: "09:30",   # Good Morning, Sheru Bhai
-    99: "19:30",   # Shaam Ki Sawari?
-    55: "21:30",   # Duniya So Rahi Hai… Hum Aage Hain
-    100: "21:30",  # Raat Ke Raja
+    12: "07:00",   # Tadban Tadban… Subah Ho Gayi
+    98: "08:00",   # Good Morning, Sheru Bhai
+    99: "18:00",   # Shaam Ki Sawari?
+    55: "23:00",   # Duniya So Rahi Hai… Hum Aage Hain
+    100: "22:00",  # Raat Ke Raja
 }
 # Only on Saturday / Sunday.
 WEEKEND_ONLY = {13, 108}
 # Only in these months.
 MONTHS_ONLY = {107: [12, 1, 2]}  # winter
-# Sent once on a fixed date + slot, outside the rotation. (MM-DD, slot)
+# Sent once on a fixed date, in the first send at or after the slot. (MM-DD, slot)
 DATED = {
-    105: ("12-25", "09:30"),  # Christmas
-    23: ("12-31", "21:30"),   # Tadban Tadban… 2027 Aa Raha Hai
-    106: ("01-01", "09:30"),  # 2027 Mein Bhai Ka Raaj
-    109: ("01-14", "13:30"),  # Patang Udao (Makar Sankranti)
-    110: ("01-26", "09:30"),  # Republic Day
+    105: ("12-25", "09:00"),  # Christmas
+    23: ("12-31", "21:00"),   # Tadban Tadban… 2027 Aa Raha Hai
+    106: ("01-01", "09:00"),  # 2027 Mein Bhai Ka Raaj
+    109: ("01-14", "13:00"),  # Patang Udao (Makar Sankranti)
+    110: ("01-26", "09:00"),  # Republic Day
 }
 # Win-back messages: they only make sense for players who stopped playing,
 # so they go to a separate topic and are not part of the daily rotation.

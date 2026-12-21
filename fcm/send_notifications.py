@@ -1,16 +1,18 @@
-"""Send Sheru Bhai FCM notifications 4 times a day (IST): 09:30, 13:30, 19:30, 21:30.
+"""Send one Sheru Bhai FCM notification per hour, 07:00 to 23:59 IST (17 a day).
 
 Two ways to run it:
 
-  1. Daemon (keeps running, sends at each slot):
+  1. Daemon (keeps running, sends at the start of each hour):
          python send_notifications.py --daemon
 
-  2. One-shot, triggered by cron / Task Scheduler at each slot time:
+  2. One-shot, triggered at any time (run it as often as you like; it sends at
+     most once per hour and never between 00:00 and 07:00):
          python send_notifications.py --slot auto
 
 Other options:
   --dry-run              print what would be sent, send nothing
-  --slot 09:30           force a slot
+  --slot 09:00           pick a slot by hand (07:00 ... 23:00)
+  --force                send even if this hour was already sent
   --send-lapsed ID       send one win-back notification (ids 22, 95, 96, 97) to the lapsed topic
   --test-token TOKEN     send to one device token instead of the topic (for testing)
 
@@ -32,8 +34,7 @@ PAYLOADS = HERE / "payloads.json"
 STATE = HERE / "send_state.json"
 LOG = HERE / "send_log.jsonl"
 TZ = ZoneInfo("Asia/Kolkata")
-SLOTS = ["09:30", "13:30", "19:30", "21:30"]
-AUTO_WINDOW_MIN = 20  # --slot auto matches a slot within ±20 minutes
+SLOTS = [f"{h:02d}:00" for h in range(7, 24)]  # one per hour; "07:00" means 07:00-07:59
 
 
 # ---------------------------------------------------------------- state ----
@@ -63,12 +64,13 @@ def eligible(item, now, slot):
 
 
 def pick(items, state, now, slot):
-    # 1. A dated notification for today and this slot wins.
+    # 1. A dated notification for today wins, from its hour on (so a missed
+    #    hour delays it instead of losing it).
     today = now.strftime("%m-%d")
     for it in items:
         sch = it["schedule"]
         key = f"{now.year}-{it['id']}"
-        if sch["type"] == "dated" and sch["date"] == today and sch["slot"] == slot \
+        if sch["type"] == "dated" and sch["date"] == today and slot >= sch["slot"] \
                 and key not in state["dated_sent"]:
             return it, "dated"
     # 2. Next unsent rotation item, in CSV order. Slot-specific items are
@@ -158,12 +160,8 @@ def run_slot(slot, items, args):
 
 
 def auto_slot(now):
-    for s in SLOTS:
-        h, m = map(int, s.split(":"))
-        t = now.replace(hour=h, minute=m, second=0, microsecond=0)
-        if abs((now - t).total_seconds()) <= AUTO_WINDOW_MIN * 60:
-            return s
-    return None
+    s = f"{now.hour:02d}:00"
+    return s if s in SLOTS else None
 
 
 def next_slot_time(now):
@@ -178,7 +176,7 @@ def next_slot_time(now):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--daemon", action="store_true")
-    ap.add_argument("--slot", help="09:30 | 13:30 | 19:30 | 21:30 | auto")
+    ap.add_argument("--slot", help="07:00 ... 23:00 | auto (the current hour)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--fcm-dry-run", action="store_true",
                     help="like --dry-run, but FCM validates the message (needs credentials; delivers nothing)")
@@ -215,10 +213,13 @@ def main():
         return
 
     if not args.slot:
-        sys.exit("Use --daemon or --slot (09:30 | 13:30 | 19:30 | 21:30 | auto).")
+        sys.exit("Use --daemon or --slot (07:00 ... 23:00 | auto).")
     slot = auto_slot(datetime.now(TZ)) if args.slot == "auto" else args.slot
+    if slot is None:
+        print("Quiet hours (00:00-06:59 IST); nothing sent.")
+        return
     if slot not in SLOTS:
-        sys.exit("Not within 20 min of a slot time; nothing sent.")
+        sys.exit("Unknown slot; use 07:00 ... 23:00 or auto.")
     run_slot(slot, items, args)
 
 

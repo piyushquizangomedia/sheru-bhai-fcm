@@ -2,23 +2,20 @@ name: Sheru Bhai FCM
 
 on:
   schedule:
-    # GitHub cron is UTC (IST = UTC+5:30). Fired 5 min early because
-    # scheduled runs often start late. The step below maps each line to a slot.
-    - cron: '55 3 * * *'   # 09:30 IST
-    - cron: '55 7 * * *'   # 13:30 IST
-    - cron: '55 13 * * *'  # 19:30 IST
-    - cron: '55 15 * * *'  # 21:30 IST
+    # One notification per hour, 07:00-23:59 IST. GitHub starts scheduled runs
+    # late and drops some, so this ticks 4 times an hour; the script sends only
+    # the first time in each IST hour and nothing between 00:00 and 07:00.
+    - cron: '7,22,37,52 1-18 * * *'   # 06:37-00:22 IST
   workflow_dispatch:
     inputs:
-      slot:
-        description: 'Slot to send'
-        type: choice
-        options: ['09:30', '13:30', '19:30', '21:30']
-        default: '09:30'
       dry_run:
         description: 'Dry run (print only, send nothing)'
         type: boolean
         default: true
+      force:
+        description: 'Send now even if this hour was already sent'
+        type: boolean
+        default: false
       lapsed_id:
         description: 'Optional: win-back id (22, 95, 96, 97) to send to lapsed_users instead'
         required: false
@@ -40,6 +37,8 @@ jobs:
         working-directory: fcm
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest send_state.json, even if this run was queued earlier
 
       - uses: actions/setup-python@v5
         with:
@@ -59,9 +58,7 @@ jobs:
 
       - name: Send
         env:
-          EVENT: ${{ github.event_name }}
-          SCHEDULE: ${{ github.event.schedule }}
-          IN_SLOT: ${{ inputs.slot }}
+          IN_FORCE: ${{ inputs.force }}
           IN_DRY: ${{ inputs.dry_run }}
           IN_LAPSED: ${{ inputs.lapsed_id }}
         run: |
@@ -71,18 +68,9 @@ jobs:
             python send_notifications.py --send-lapsed "$IN_LAPSED" --credentials "" $DRY
             exit 0
           fi
-          if [ "$EVENT" = "schedule" ]; then
-            case "$SCHEDULE" in
-              '55 3 * * *')  SLOT=09:30 ;;
-              '55 7 * * *')  SLOT=13:30 ;;
-              '55 13 * * *') SLOT=19:30 ;;
-              '55 15 * * *') SLOT=21:30 ;;
-              *) echo "Unknown schedule '$SCHEDULE'"; exit 1 ;;
-            esac
-          else
-            SLOT="$IN_SLOT"
-          fi
-          python send_notifications.py --slot "$SLOT" --credentials "" $DRY
+          FORCE=""
+          [ "$IN_FORCE" = "true" ] && FORCE="--force"
+          python send_notifications.py --slot auto --credentials "" $DRY $FORCE
 
       - name: Commit send state
         run: |
